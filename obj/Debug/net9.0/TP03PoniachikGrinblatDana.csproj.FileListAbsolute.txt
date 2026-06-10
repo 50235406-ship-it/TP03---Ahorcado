@@ -1,0 +1,188 @@
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\appsettings.Development.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\appsettings.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.staticwebassets.runtime.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.staticwebassets.endpoints.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.exe
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.deps.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.runtimeconfig.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.dll
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.pdb
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.GeneratedMSBuildEditorConfig.editorconfig
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.AssemblyInfoInputs.cache
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.AssemblyInfo.cs
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.csproj.CoreCompileInputs.cache
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.MvcApplicationPartsAssemblyInfo.cache
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.RazorAssemblyInfo.cache
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.RazorAssemblyInfo.cs
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\scopedcss\bundle\TP03PoniachikGrinblatDana.styles.css
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\scopedcss\projectbundle\TP03PoniachikGrinblatDana.bundle.scp.css
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\xjx0cfieao-61n19gt1b8.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\5rgy7ewc3z-bqjiyaj88i.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\hvszbf5g9c-c2jlpeoesf.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\9xpd9rvhk7-erw9l3u2r3.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\1og48fr096-aexeepp0ev.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\3ow28fflqo-d7shbmvgxk.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\zc8vlv0dil-ausgxo2sd3.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\9vppkjieac-k8d9w2qqmf.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\me0dlrc3wf-cosvhxvwiu.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\5wsahiz4wh-ub07r2b239.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\idbxi0yt8n-fvhpjtyr6v.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\0br8ep7xyk-b7pk76d08c.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\6osg7hh2b3-fsbi9cje9m.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\blrbr8zuln-rzd6atqjts.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\j5j126cgnz-ee0r1s7dh0.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\6rmn7lvwo9-dxx9fxp4il.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\uyz5jztao3-jd9uben2k1.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\4dl0l0ahra-khv3u5hwcm.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\8omogogcnc-r4e9w2rdcm.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\beqnk8uk4j-lcd1t2u6c8.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\i27haxfp6g-c2oey78nd0.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\6i6g4y0q39-tdbxkamptv.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\2yu8ojl9p1-j5mq2jizvt.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\gdd5cldtdi-06098lyss8.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\dvynzf7dt3-nvvlpmu67g.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\g0utxzjgpm-s35ty4nyc5.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\7rlolcqobz-pj5nd1wqec.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\avrp2eqwro-46ein0sx1k.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\wo4unqfvap-v0zj4ognzu.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\x76hc8l0cx-37tfw0ft22.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\dnfi751qmz-hrwsygsryq.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\vo7lpmjae6-pk9g2wxc8p.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\3dtdejt32d-ft3s53vfgj.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\433t1mbkvl-6cfz1n2cew.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\fqh9fsnu3w-6pdc2jztkx.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\wguzp3depk-493y06b0oq.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\hs95z0bje7-iovd86k7lj.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\ishtwvxyo7-vr1egmr9el.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\v0awcabw5s-kbrnm935zg.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\r4lk6xgw1b-jj8uyg4cgr.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\891ltjkebo-y7v9cxd14o.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\dayfn1zrvj-notf2xhcfb.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\gkoh44ewlt-h1s4sie4z3.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\ffbf0bet66-63fj8s7r0e.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\qtifv01sut-0j3bgjxly4.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\wb7nftwsg3-47otxtyo56.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\plqsphb9g2-4v8eqarkd7.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\c7lo3jcyr4-356vix0kms.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\0jsodhqspk-83jwlth58m.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\udz1z99tst-mrlpezrjn3.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\vvv4w7xsmw-lzl9nlhx6b.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\qbobffayse-ag7o75518u.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\112cu0si4d-x0q3zqp4vz.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\urba61tpc4-0i3buxo5is.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\8iw6sm3dmu-o1o13a6vjx.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\xyst0gq109-ttgo8qnofa.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\pwfda0dcj2-2z0ns9nrw6.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\knut51ji5g-muycvpuwrr.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\gbm9ym41ai-87fc7y1x7t.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\vs2txsx7kn-mlv21k5csn.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\d0pc2p51to-dlcenzqrn3.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\j7nvuvbyss-dlcenzqrn3.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.build.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.development.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.dll
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\refint\TP03PoniachikGrinblatDana.dll
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.pdb
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.genruntimeconfig.cache
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\ref\TP03PoniachikGrinblatDana.dll
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\5v5hvtyu0f-fmmtg6sy1x.gz
+D:\Usuario\Martop\Desktop\Mis cosas\Ort\Programacion-Ti\2026\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\zo4dtp1odk-uacatmfgxw.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\appsettings.Development.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\appsettings.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.staticwebassets.runtime.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.staticwebassets.endpoints.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.exe
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.deps.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.runtimeconfig.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.dll
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\bin\Debug\net9.0\TP03PoniachikGrinblatDana.pdb
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\rpswa.dswa.cache.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.GeneratedMSBuildEditorConfig.editorconfig
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.AssemblyInfoInputs.cache
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.AssemblyInfo.cs
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.csproj.CoreCompileInputs.cache
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.MvcApplicationPartsAssemblyInfo.cache
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.RazorAssemblyInfo.cache
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.RazorAssemblyInfo.cs
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\rjimswa.dswa.cache.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\scopedcss\bundle\TP03PoniachikGrinblatDana.styles.css
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\scopedcss\projectbundle\TP03PoniachikGrinblatDana.bundle.scp.css
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\5v5hvtyu0f-fmmtg6sy1x.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\xjx0cfieao-61n19gt1b8.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\5rgy7ewc3z-bqjiyaj88i.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\hvszbf5g9c-c2jlpeoesf.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\9xpd9rvhk7-erw9l3u2r3.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\1og48fr096-aexeepp0ev.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\3ow28fflqo-d7shbmvgxk.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\zc8vlv0dil-ausgxo2sd3.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\9vppkjieac-k8d9w2qqmf.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\me0dlrc3wf-cosvhxvwiu.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\5wsahiz4wh-ub07r2b239.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\idbxi0yt8n-fvhpjtyr6v.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\0br8ep7xyk-b7pk76d08c.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\6osg7hh2b3-fsbi9cje9m.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\blrbr8zuln-rzd6atqjts.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\j5j126cgnz-ee0r1s7dh0.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\6rmn7lvwo9-dxx9fxp4il.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\uyz5jztao3-jd9uben2k1.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\4dl0l0ahra-khv3u5hwcm.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\8omogogcnc-r4e9w2rdcm.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\beqnk8uk4j-lcd1t2u6c8.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\i27haxfp6g-c2oey78nd0.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\6i6g4y0q39-tdbxkamptv.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\2yu8ojl9p1-j5mq2jizvt.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\gdd5cldtdi-06098lyss8.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\dvynzf7dt3-nvvlpmu67g.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\g0utxzjgpm-s35ty4nyc5.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\7rlolcqobz-pj5nd1wqec.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\avrp2eqwro-46ein0sx1k.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\wo4unqfvap-v0zj4ognzu.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\x76hc8l0cx-37tfw0ft22.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\dnfi751qmz-hrwsygsryq.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\vo7lpmjae6-pk9g2wxc8p.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\3dtdejt32d-ft3s53vfgj.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\433t1mbkvl-6cfz1n2cew.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\fqh9fsnu3w-6pdc2jztkx.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\wguzp3depk-493y06b0oq.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\hs95z0bje7-iovd86k7lj.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\ishtwvxyo7-vr1egmr9el.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\v0awcabw5s-kbrnm935zg.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\r4lk6xgw1b-jj8uyg4cgr.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\891ltjkebo-y7v9cxd14o.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\dayfn1zrvj-notf2xhcfb.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\gkoh44ewlt-h1s4sie4z3.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\ffbf0bet66-63fj8s7r0e.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\qtifv01sut-0j3bgjxly4.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\wb7nftwsg3-47otxtyo56.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\plqsphb9g2-4v8eqarkd7.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\c7lo3jcyr4-356vix0kms.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\0jsodhqspk-83jwlth58m.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\udz1z99tst-mrlpezrjn3.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\vvv4w7xsmw-lzl9nlhx6b.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\qbobffayse-ag7o75518u.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\112cu0si4d-x0q3zqp4vz.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\urba61tpc4-0i3buxo5is.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\8iw6sm3dmu-o1o13a6vjx.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\xyst0gq109-ttgo8qnofa.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\pwfda0dcj2-2z0ns9nrw6.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\knut51ji5g-muycvpuwrr.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\gbm9ym41ai-87fc7y1x7t.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\vs2txsx7kn-mlv21k5csn.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\d0pc2p51to-dlcenzqrn3.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\j7nvuvbyss-dlcenzqrn3.gz
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.build.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.build.json.cache
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.development.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.dll
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\refint\TP03PoniachikGrinblatDana.dll
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.pdb
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\TP03PoniachikGrinblatDana.genruntimeconfig.cache
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\ref\TP03PoniachikGrinblatDana.dll
+Z:\2026\Programacion\TP03PoniachikGrinblatDana\obj\Debug\net9.0\compressed\zo4dtp1odk-89y1mmseea.gz
